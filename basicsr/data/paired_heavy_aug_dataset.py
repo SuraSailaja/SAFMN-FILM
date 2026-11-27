@@ -23,8 +23,7 @@ class PairedHeavyAugDataset(data.Dataset):
     Choices:
         1. horizontal flip
         2. rotation
-        3. Gaussian blur on LR only
-        4. Gaussian noise on LR only
+        3. paired affine transformation
 
     The augmentation type is NOT provided to the model.
     """
@@ -102,51 +101,48 @@ class PairedHeavyAugDataset(data.Dataset):
                 gt_path
             )
 
-            # Exactly ONE augmentation.
-            aug_type = random.choice([
-                'hflip',
-                'rotation',
-                'blur',
-                'noise'
-            ])
+            # Apply affine to EVERY training sample, then one extra transform.
+            h_lq, w_lq = img_lq.shape[:2]
+            h_gt, w_gt = img_gt.shape[:2]
 
-            if aug_type == 'hflip':
-                img_gt = np.flip(img_gt, axis=1).copy()
-                img_lq = np.flip(img_lq, axis=1).copy()
-
-            elif aug_type == 'rotation':
-                k = random.choice([1, 2, 3])
-                img_gt = np.rot90(img_gt, k=k).copy()
-                img_lq = np.rot90(img_lq, k=k).copy()
-
-            elif aug_type == 'blur':
-                sigma = random.uniform(0.5, 1.5)
-
-                kernel_size = int(
-                    2 * round(3 * sigma) + 1
+            if h_gt != h_lq * scale or w_gt != w_lq * scale:
+                raise ValueError(
+                    f"Expected HR dimensions to be {scale}x LR; "
+                    f"got HR {(h_gt, w_gt)}, LR {(h_lq, w_lq)}."
                 )
 
-                img_lq = cv2.GaussianBlur(
-                    img_lq,
-                    (kernel_size, kernel_size),
-                    sigmaX=sigma,
-                    sigmaY=sigma
-                )
+            angle = random.uniform(-35.0, 35.0)
+            zoom = random.uniform(0.65, 1.35)
+            tx = random.uniform(-0.16, 0.16) * w_lq
+            ty = random.uniform(-0.16, 0.16) * h_lq
 
-            elif aug_type == 'noise':
-                sigma = random.uniform(2.0, 10.0) / 255.0
+            def affine_matrix(width, height, dx, dy):
+                center = ((width - 1) / 2.0, (height - 1) / 2.0)
+                matrix = cv2.getRotationMatrix2D(center, angle, zoom)
+                matrix[0, 2] += dx
+                matrix[1, 2] += dy
+                return matrix
 
-                noise = np.random.normal(
-                    0.0,
-                    sigma,
-                    img_lq.shape
-                ).astype(np.float32)
+            mat_lq = affine_matrix(w_lq, h_lq, tx, ty)
+            mat_gt = affine_matrix(
+                w_gt, h_gt, tx * scale, ty * scale
+            )
 
-                img_lq = np.clip(
-                    img_lq + noise,
-                    0.0,
-                    1.0
-                )
+            img_lq = cv2.warpAffine(
+                img_lq, mat_lq, (w_lq, h_lq),
+                flags=cv2.INTER_CUBIC,
+                borderMode=cv2.BORDER_REFLECT_101
+            )
+            img_gt = cv2.warpAffine(
+                img_gt, mat_gt, (w_gt, h_gt),
+                flags=cv2.INTER_CUBIC,
+                borderMode=cv2.BORDER_REFLECT_101
+            )
+
+            # Apply the same random 90-degree-multiple rotation to LR and HR.
+            k = random.choice([1, 2, 3])
+            img_lq = np.rot90(img_lq, k=k).copy()
+            img_gt = np.rot90(img_gt, k=k).copy()
 
         else:
             aug_type = 'none'

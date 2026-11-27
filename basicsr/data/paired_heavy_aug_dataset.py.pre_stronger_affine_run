@@ -1,0 +1,205 @@
+import cv2
+import numpy as np
+import random
+
+from torch.utils import data as data
+from torchvision.transforms.functional import normalize
+
+from basicsr.data.data_util import (
+    paired_paths_from_folder,
+    paired_paths_from_lmdb,
+    paired_paths_from_meta_info_file
+)
+from basicsr.data.transforms import paired_random_crop
+from basicsr.utils import FileClient, imfrombytes, img2tensor
+from basicsr.utils.matlab_functions import rgb2ycbcr
+from basicsr.utils.registry import DATASET_REGISTRY
+
+
+@DATASET_REGISTRY.register()
+class PairedHeavyAugDataset(data.Dataset):
+    """Paired dataset with exactly one blind augmentation per sample.
+
+    Choices:
+        1. horizontal flip
+        2. rotation
+        3. paired affine transformation
+
+    The augmentation type is NOT provided to the model.
+    """
+
+    def __init__(self, opt):
+        super(PairedHeavyAugDataset, self).__init__()
+
+        self.opt = opt
+        self.file_client = None
+        self.io_backend_opt = opt['io_backend']
+
+        self.mean = opt['mean'] if 'mean' in opt else None
+        self.std = opt['std'] if 'std' in opt else None
+
+        self.gt_folder = opt['dataroot_gt']
+        self.lq_folder = opt['dataroot_lq']
+
+        self.filename_tmpl = opt.get('filename_tmpl', '{}')
+
+        if self.io_backend_opt['type'] == 'lmdb':
+            self.io_backend_opt['db_paths'] = [
+                self.lq_folder, self.gt_folder
+            ]
+            self.io_backend_opt['client_keys'] = ['lq', 'gt']
+
+            self.paths = paired_paths_from_lmdb(
+                [self.lq_folder, self.gt_folder],
+                ['lq', 'gt']
+            )
+
+        elif 'meta_info_file' in opt and opt['meta_info_file'] is not None:
+            self.paths = paired_paths_from_meta_info_file(
+                [self.lq_folder, self.gt_folder],
+                ['lq', 'gt'],
+                opt['meta_info_file'],
+                self.filename_tmpl
+            )
+
+        else:
+            self.paths = paired_paths_from_folder(
+                [self.lq_folder, self.gt_folder],
+                ['lq', 'gt'],
+                self.filename_tmpl
+            )
+
+    def __getitem__(self, index):
+
+        if self.file_client is None:
+            self.file_client = FileClient(
+                self.io_backend_opt.pop('type'),
+                **self.io_backend_opt
+            )
+
+        scale = self.opt['scale']
+
+        # Load GT
+        gt_path = self.paths[index]['gt_path']
+        img_bytes = self.file_client.get(gt_path, 'gt')
+        img_gt = imfrombytes(img_bytes, float32=True)
+
+        # Load LR
+        lq_path = self.paths[index]['lq_path']
+        img_bytes = self.file_client.get(lq_path, 'lq')
+        img_lq = imfrombytes(img_bytes, float32=True)
+
+        # Training crop
+        if self.opt['phase'] == 'train':
+            gt_size = self.opt['gt_size']
+
+            img_gt, img_lq = paired_random_crop(
+                img_gt,
+                img_lq,
+                gt_size,
+                scale,
+                gt_path
+            )
+
+            # Apply affine to EVERY training sample, then one extra transform.
+            h_lq, w_lq = img_lq.shape[:2]
+            h_gt, w_gt = img_gt.shape[:2]
+
+            if h_gt != h_lq * scale or w_gt != w_lq * scale:
+                raise ValueError(
+                    f"Expected HR dimensions to be {scale}x LR; "
+                    f"got HR {(h_gt, w_gt)}, LR {(h_lq, w_lq)}."
+                )
+
+            angle = random.uniform(-25.0, 25.0)
+            zoom = random.uniform(0.75, 1.25)
+            tx = random.uniform(-0.12, 0.12) * w_lq
+            ty = random.uniform(-0.12, 0.12) * h_lq
+
+            def affine_matrix(width, height, dx, dy):
+                center = ((width - 1) / 2.0, (height - 1) / 2.0)
+                matrix = cv2.getRotationMatrix2D(center, angle, zoom)
+                matrix[0, 2] += dx
+                matrix[1, 2] += dy
+                return matrix
+
+            mat_lq = affine_matrix(w_lq, h_lq, tx, ty)
+            mat_gt = affine_matrix(
+                w_gt, h_gt, tx * scale, ty * scale
+            )
+
+            img_lq = cv2.warpAffine(
+                img_lq, mat_lq, (w_lq, h_lq),
+                flags=cv2.INTER_CUBIC,
+                borderMode=cv2.BORDER_REFLECT_101
+            )
+            img_gt = cv2.warpAffine(
+                img_gt, mat_gt, (w_gt, h_gt),
+                flags=cv2.INTER_CUBIC,
+                borderMode=cv2.BORDER_REFLECT_101
+            )
+
+            # Then randomly apply either a horizontal flip or a 90-degree rotation.
+            aug_type = random.choice(['hflip', 'rotation'])
+
+            if aug_type == 'hflip':
+                img_gt = np.flip(img_gt, axis=1).copy()
+                img_lq = np.flip(img_lq, axis=1).copy()
+            else:
+                k = random.choice([1, 2, 3])
+                img_gt = np.rot90(img_gt, k=k).copy()
+                img_lq = np.rot90(img_lq, k=k).copy()
+
+        else:
+            aug_type = 'none'
+
+            # Validation/test crop.
+            img_gt = img_gt[
+                0:img_lq.shape[0] * scale,
+                0:img_lq.shape[1] * scale,
+                :
+            ]
+
+        # Color space transform
+        if 'color' in self.opt and self.opt['color'] == 'y':
+            img_gt = rgb2ycbcr(
+                img_gt,
+                y_only=True
+            )[..., None]
+
+            img_lq = rgb2ycbcr(
+                img_lq,
+                y_only=True
+            )[..., None]
+
+        # BGR -> RGB, HWC -> CHW
+        img_gt, img_lq = img2tensor(
+            [img_gt, img_lq],
+            bgr2rgb=True,
+            float32=True
+        )
+
+        # Normalize
+        if self.mean is not None or self.std is not None:
+            normalize(
+                img_lq,
+                self.mean,
+                self.std,
+                inplace=True
+            )
+            normalize(
+                img_gt,
+                self.mean,
+                self.std,
+                inplace=True
+            )
+
+        return {
+            'lq': img_lq,
+            'gt': img_gt,
+            'lq_path': lq_path,
+            'gt_path': gt_path
+        }
+
+    def __len__(self):
+        return len(self.paths)

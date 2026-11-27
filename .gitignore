@@ -37,3 +37,37 @@ safmn_inspection.txt
 .idea/
 *.swp
 *.swo
+
+# Python environments
+.venv/
+.venv-repro/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Training outputs and checkpoints
+/experiments/
+/results/
+/tb_logger/
+/wandb/
+*.pth
+*.pt
+*.state
+*.ckpt
+*.log
+
+# Dataset copies
+/datasets/
+/data/
+
+# Generated visualizations
+/augmentation_visualization/
+/visualization_CFinal_DFinal_*/
+
+# Temporary archives
+*.tar.gz
+*.zip
+
+# Secrets
+.env
+.env.*

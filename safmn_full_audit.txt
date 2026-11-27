@@ -1,0 +1,388 @@
+
+====================================================================================================
+EXPERIMENT: SAFMN_ModelA_b256_lr0.002_52K_DF2K_x4
+PSNR log entries: 11
+Highest logged PSNR: 28.8891 dB | iteration: not recorded
+Latest PSNR entry: 28.8891 dB
+Source: experiments/SAFMN_ModelA_b256_lr0.002_52K_DF2K_x4/train_SAFMN_ModelA_b256_lr0.002_52K_DF2K_x4_20260912_192957.log:892
+Last 5 PSNR records:
+  experiments/SAFMN_ModelA_b256_lr0.002_52K_DF2K_x4/train_SAFMN_ModelA_b256_lr0.002_52K_DF2K_x4_20260912_192957.log:705 | PSNR=28.8766 | Best=None | iter=
+  experiments/SAFMN_ModelA_b256_lr0.002_52K_DF2K_x4/train_SAFMN_ModelA_b256_lr0.002_52K_DF2K_x4_20260912_192957.log:759 | PSNR=28.8840 | Best=None | iter=
+  experiments/SAFMN_ModelA_b256_lr0.002_52K_DF2K_x4/train_SAFMN_ModelA_b256_lr0.002_52K_DF2K_x4_20260912_192957.log:813 | PSNR=28.8877 | Best=None | iter=
+  experiments/SAFMN_ModelA_b256_lr0.002_52K_DF2K_x4/train_SAFMN_ModelA_b256_lr0.002_52K_DF2K_x4_20260912_192957.log:867 | PSNR=28.8889 | Best=None | iter=
+  experiments/SAFMN_ModelA_b256_lr0.002_52K_DF2K_x4/train_SAFMN_ModelA_b256_lr0.002_52K_DF2K_x4_20260912_192957.log:892 | PSNR=28.8891 | Best=None | iter=
+Checkpoints:
+  experiments/SAFMN_ModelA_b256_lr0.002_52K_DF2K_x4/models/net_g_10000.pth (1.9 MB)
+  experiments/SAFMN_ModelA_b256_lr0.002_52K_DF2K_x4/models/net_g_15000.pth (1.9 MB)
+  experiments/SAFMN_ModelA_b256_lr0.002_52K_DF2K_x4/models/net_g_20000.pth (1.9 MB)
+  experiments/SAFMN_ModelA_b256_lr0.002_52K_DF2K_x4/models/net_g_25000.pth (1.9 MB)
+  experiments/SAFMN_ModelA_b256_lr0.002_52K_DF2K_x4/models/net_g_30000.pth (1.9 MB)
+  experiments/SAFMN_ModelA_b256_lr0.002_52K_DF2K_x4/models/net_g_35000.pth (1.9 MB)
+  experiments/SAFMN_ModelA_b256_lr0.002_52K_DF2K_x4/models/net_g_40000.pth (1.9 MB)
+  experiments/SAFMN_ModelA_b256_lr0.002_52K_DF2K_x4/models/net_g_45000.pth (1.9 MB)
+  experiments/SAFMN_ModelA_b256_lr0.002_52K_DF2K_x4/models/net_g_5000.pth (1.9 MB)
+  experiments/SAFMN_ModelA_b256_lr0.002_52K_DF2K_x4/models/net_g_50000.pth (1.9 MB)
+  experiments/SAFMN_ModelA_b256_lr0.002_52K_DF2K_x4/models/net_g_latest.pth (1.9 MB)
+
+====================================================================================================
+EXPERIMENT: SAFMN_ModelB10_b256_lr0.002_5.2K_DF2K_x4
+PSNR log entries: 2
+Highest logged PSNR: 28.4108 dB | iteration: not recorded
+Latest PSNR entry: 28.4108 dB
+Source: experiments/SAFMN_ModelB10_b256_lr0.002_5.2K_DF2K_x4/train_SAFMN_ModelB10_b256_lr0.002_5.2K_DF2K_x4_20260926_003546.log:390
+Last 5 PSNR records:
+  experiments/SAFMN_ModelB10_b256_lr0.002_5.2K_DF2K_x4/train_SAFMN_ModelB10_b256_lr0.002_5.2K_DF2K_x4_20260926_003546.log:383 | PSNR=28.3682 | Best=None | iter=
+  experiments/SAFMN_ModelB10_b256_lr0.002_5.2K_DF2K_x4/train_SAFMN_ModelB10_b256_lr0.002_5.2K_DF2K_x4_20260926_003546.log:390 | PSNR=28.4108 | Best=None | iter=
+Checkpoints:
+  experiments/SAFMN_ModelB10_b256_lr0.002_5.2K_DF2K_x4/models/net_g_5000.pth (1.9 MB)
+  experiments/SAFMN_ModelB10_b256_lr0.002_5.2K_DF2K_x4/models/net_g_latest.pth (1.9 MB)
+
+====================================================================================================
+EXPERIMENT: SAFMN_ModelB10_b256_lr0.002_52K_DF2K_x4
+PSNR log entries: 11
+Highest logged PSNR: 28.8565 dB | iteration: not recorded
+Latest PSNR entry: 28.8485 dB
+Source: experiments/SAFMN_ModelB10_b256_lr0.002_52K_DF2K_x4/train_SAFMN_ModelB10_b256_lr0.002_52K_DF2K_x4_20260914_223350.log:493
+Last 5 PSNR records:
+  experiments/SAFMN_ModelB10_b256_lr0.002_52K_DF2K_x4/train_SAFMN_ModelB10_b256_lr0.002_52K_DF2K_x4_20260914_154530.log:490 | PSNR=28.7847 | Best=None | iter=
+  experiments/SAFMN_ModelB10_b256_lr0.002_52K_DF2K_x4/train_SAFMN_ModelB10_b256_lr0.002_52K_DF2K_x4_20260914_154530.log:544 | PSNR=28.8120 | Best=None | iter=
+  experiments/SAFMN_ModelB10_b256_lr0.002_52K_DF2K_x4/train_SAFMN_ModelB10_b256_lr0.002_52K_DF2K_x4_20260914_154530.log:598 | PSNR=28.8293 | Best=None | iter=
+  experiments/SAFMN_ModelB10_b256_lr0.002_52K_DF2K_x4/train_SAFMN_ModelB10_b256_lr0.002_52K_DF2K_x4_20260914_154530.log:652 | PSNR=28.8406 | Best=None | iter=
+  experiments/SAFMN_ModelB10_b256_lr0.002_52K_DF2K_x4/train_SAFMN_ModelB10_b256_lr0.002_52K_DF2K_x4_20260914_154530.log:706 | PSNR=28.8485 | Best=None | iter=
+Checkpoints:
+  experiments/SAFMN_ModelB10_b256_lr0.002_52K_DF2K_x4/models/net_g_10000.pth (1.9 MB)
+  experiments/SAFMN_ModelB10_b256_lr0.002_52K_DF2K_x4/models/net_g_15000.pth (1.9 MB)
+  experiments/SAFMN_ModelB10_b256_lr0.002_52K_DF2K_x4/models/net_g_20000.pth (1.9 MB)
+  experiments/SAFMN_ModelB10_b256_lr0.002_52K_DF2K_x4/models/net_g_25000.pth (1.9 MB)
+  experiments/SAFMN_ModelB10_b256_lr0.002_52K_DF2K_x4/models/net_g_30000.pth (1.9 MB)
+  experiments/SAFMN_ModelB10_b256_lr0.002_52K_DF2K_x4/models/net_g_35000.pth (1.9 MB)
+  experiments/SAFMN_ModelB10_b256_lr0.002_52K_DF2K_x4/models/net_g_40000.pth (1.9 MB)
+  experiments/SAFMN_ModelB10_b256_lr0.002_52K_DF2K_x4/models/net_g_45000.pth (1.9 MB)
+  experiments/SAFMN_ModelB10_b256_lr0.002_52K_DF2K_x4/models/net_g_5000.pth (1.9 MB)
+  experiments/SAFMN_ModelB10_b256_lr0.002_52K_DF2K_x4/models/net_g_50000.pth (1.9 MB)
+  experiments/SAFMN_ModelB10_b256_lr0.002_52K_DF2K_x4/models/net_g_latest.pth (1.9 MB)
+
+====================================================================================================
+EXPERIMENT: SAFMN_ModelB25_b256_lr0.002_13K_DF2K_x4
+PSNR log entries: 3
+Highest logged PSNR: 28.7363 dB | iteration: not recorded
+Latest PSNR entry: 28.7363 dB
+Source: experiments/SAFMN_ModelB25_b256_lr0.002_13K_DF2K_x4/train_SAFMN_ModelB25_b256_lr0.002_13K_DF2K_x4_20260926_002839.log:472
+Last 5 PSNR records:
+  experiments/SAFMN_ModelB25_b256_lr0.002_13K_DF2K_x4/train_SAFMN_ModelB25_b256_lr0.002_13K_DF2K_x4_20260926_002839.log:383 | PSNR=28.3246 | Best=None | iter=
+  experiments/SAFMN_ModelB25_b256_lr0.002_13K_DF2K_x4/train_SAFMN_ModelB25_b256_lr0.002_13K_DF2K_x4_20260926_002839.log:437 | PSNR=28.7218 | Best=None | iter=
+  experiments/SAFMN_ModelB25_b256_lr0.002_13K_DF2K_x4/train_SAFMN_ModelB25_b256_lr0.002_13K_DF2K_x4_20260926_002839.log:472 | PSNR=28.7363 | Best=None | iter=
+Checkpoints:
+  experiments/SAFMN_ModelB25_b256_lr0.002_13K_DF2K_x4/models/net_g_10000.pth (1.9 MB)
+  experiments/SAFMN_ModelB25_b256_lr0.002_13K_DF2K_x4/models/net_g_5000.pth (1.9 MB)
+  experiments/SAFMN_ModelB25_b256_lr0.002_13K_DF2K_x4/models/net_g_latest.pth (1.9 MB)
+
+====================================================================================================
+EXPERIMENT: SAFMN_ModelB25_b256_lr0.002_52K_DF2K_x4
+PSNR log entries: 11
+Highest logged PSNR: 28.8679 dB | iteration: not recorded
+Latest PSNR entry: 28.8679 dB
+Source: experiments/SAFMN_ModelB25_b256_lr0.002_52K_DF2K_x4/train_SAFMN_ModelB25_b256_lr0.002_52K_DF2K_x4_20260913_221628.log:868
+Last 5 PSNR records:
+  experiments/SAFMN_ModelB25_b256_lr0.002_52K_DF2K_x4/train_SAFMN_ModelB25_b256_lr0.002_52K_DF2K_x4_20260913_221628.log:706 | PSNR=28.8581 | Best=None | iter=
+  experiments/SAFMN_ModelB25_b256_lr0.002_52K_DF2K_x4/train_SAFMN_ModelB25_b256_lr0.002_52K_DF2K_x4_20260913_221628.log:760 | PSNR=28.8635 | Best=None | iter=
+  experiments/SAFMN_ModelB25_b256_lr0.002_52K_DF2K_x4/train_SAFMN_ModelB25_b256_lr0.002_52K_DF2K_x4_20260913_221628.log:814 | PSNR=28.8667 | Best=None | iter=
+  experiments/SAFMN_ModelB25_b256_lr0.002_52K_DF2K_x4/train_SAFMN_ModelB25_b256_lr0.002_52K_DF2K_x4_20260913_221628.log:868 | PSNR=28.8679 | Best=None | iter=
+  experiments/SAFMN_ModelB25_b256_lr0.002_52K_DF2K_x4/train_SAFMN_ModelB25_b256_lr0.002_52K_DF2K_x4_20260913_221628.log:893 | PSNR=28.8679 | Best=None | iter=
+Checkpoints:
+  experiments/SAFMN_ModelB25_b256_lr0.002_52K_DF2K_x4/models/net_g_10000.pth (1.9 MB)
+  experiments/SAFMN_ModelB25_b256_lr0.002_52K_DF2K_x4/models/net_g_15000.pth (1.9 MB)
+  experiments/SAFMN_ModelB25_b256_lr0.002_52K_DF2K_x4/models/net_g_20000.pth (1.9 MB)
+  experiments/SAFMN_ModelB25_b256_lr0.002_52K_DF2K_x4/models/net_g_25000.pth (1.9 MB)
+  experiments/SAFMN_ModelB25_b256_lr0.002_52K_DF2K_x4/models/net_g_30000.pth (1.9 MB)
+  experiments/SAFMN_ModelB25_b256_lr0.002_52K_DF2K_x4/models/net_g_35000.pth (1.9 MB)
+  experiments/SAFMN_ModelB25_b256_lr0.002_52K_DF2K_x4/models/net_g_40000.pth (1.9 MB)
+  experiments/SAFMN_ModelB25_b256_lr0.002_52K_DF2K_x4/models/net_g_45000.pth (1.9 MB)
+  experiments/SAFMN_ModelB25_b256_lr0.002_52K_DF2K_x4/models/net_g_5000.pth (1.9 MB)
+  experiments/SAFMN_ModelB25_b256_lr0.002_52K_DF2K_x4/models/net_g_50000.pth (1.9 MB)
+  experiments/SAFMN_ModelB25_b256_lr0.002_52K_DF2K_x4/models/net_g_latest.pth (1.9 MB)
+
+====================================================================================================
+EXPERIMENT: SAFMN_ModelB8_b256_lr0.002_4.16K_DF2K_x4
+PSNR log entries: 2
+Highest logged PSNR: 27.9473 dB | iteration: not recorded
+Latest PSNR entry: 27.9473 dB
+Source: experiments/SAFMN_ModelB8_b256_lr0.002_4.16K_DF2K_x4/train_SAFMN_ModelB8_b256_lr0.002_4.16K_DF2K_x4_20261106_173204.log:374
+Last 5 PSNR records:
+  experiments/SAFMN_ModelB8_b256_lr0.002_4.16K_DF2K_x4/train_SAFMN_ModelB8_b256_lr0.002_4.16K_DF2K_x4_20261106_173204.log:374 | PSNR=27.9473 | Best=None | iter=
+  experiments/SAFMN_ModelB8_b256_lr0.002_4.16K_DF2K_x4/train_SAFMN_ModelB8_b256_lr0.002_4.16K_DF2K_x4_20261106_173204.log:379 | PSNR=27.9473 | Best=None | iter=
+Checkpoints:
+  experiments/SAFMN_ModelB8_b256_lr0.002_4.16K_DF2K_x4/models/net_g_4160.pth (1.9 MB)
+  experiments/SAFMN_ModelB8_b256_lr0.002_4.16K_DF2K_x4/models/net_g_latest.pth (1.9 MB)
+
+====================================================================================================
+EXPERIMENT: SAFMN_ModelC100_b256_lr0.002_52K_DF2K_x4
+PSNR log entries: 11
+Highest logged PSNR: 28.6595 dB | iteration: not recorded
+Latest PSNR entry: 28.6526 dB
+Source: experiments/SAFMN_ModelC100_b256_lr0.002_52K_DF2K_x4/train_SAFMN_ModelC100_b256_lr0.002_52K_DF2K_x4_20260929_000204.log:760
+Last 5 PSNR records:
+  experiments/SAFMN_ModelC100_b256_lr0.002_52K_DF2K_x4/train_SAFMN_ModelC100_b256_lr0.002_52K_DF2K_x4_20260929_000204.log:706 | PSNR=28.6568 | Best=None | iter=
+  experiments/SAFMN_ModelC100_b256_lr0.002_52K_DF2K_x4/train_SAFMN_ModelC100_b256_lr0.002_52K_DF2K_x4_20260929_000204.log:760 | PSNR=28.6595 | Best=None | iter=
+  experiments/SAFMN_ModelC100_b256_lr0.002_52K_DF2K_x4/train_SAFMN_ModelC100_b256_lr0.002_52K_DF2K_x4_20260929_000204.log:814 | PSNR=28.6552 | Best=None | iter=
+  experiments/SAFMN_ModelC100_b256_lr0.002_52K_DF2K_x4/train_SAFMN_ModelC100_b256_lr0.002_52K_DF2K_x4_20260929_000204.log:868 | PSNR=28.6529 | Best=None | iter=
+  experiments/SAFMN_ModelC100_b256_lr0.002_52K_DF2K_x4/train_SAFMN_ModelC100_b256_lr0.002_52K_DF2K_x4_20260929_000204.log:893 | PSNR=28.6526 | Best=None | iter=
+Checkpoints:
+  experiments/SAFMN_ModelC100_b256_lr0.002_52K_DF2K_x4/models/net_g_10000.pth (1.9 MB)
+  experiments/SAFMN_ModelC100_b256_lr0.002_52K_DF2K_x4/models/net_g_15000.pth (1.9 MB)
+  experiments/SAFMN_ModelC100_b256_lr0.002_52K_DF2K_x4/models/net_g_20000.pth (1.9 MB)
+  experiments/SAFMN_ModelC100_b256_lr0.002_52K_DF2K_x4/models/net_g_25000.pth (1.9 MB)
+  experiments/SAFMN_ModelC100_b256_lr0.002_52K_DF2K_x4/models/net_g_30000.pth (1.9 MB)
+  experiments/SAFMN_ModelC100_b256_lr0.002_52K_DF2K_x4/models/net_g_35000.pth (1.9 MB)
+  experiments/SAFMN_ModelC100_b256_lr0.002_52K_DF2K_x4/models/net_g_40000.pth (1.9 MB)
+  experiments/SAFMN_ModelC100_b256_lr0.002_52K_DF2K_x4/models/net_g_45000.pth (1.9 MB)
+  experiments/SAFMN_ModelC100_b256_lr0.002_52K_DF2K_x4/models/net_g_5000.pth (1.9 MB)
+  experiments/SAFMN_ModelC100_b256_lr0.002_52K_DF2K_x4/models/net_g_50000.pth (1.9 MB)
+  experiments/SAFMN_ModelC100_b256_lr0.002_52K_DF2K_x4/models/net_g_latest.pth (1.9 MB)
+
+====================================================================================================
+EXPERIMENT: SAFMN_ModelC10_AffineEverySample_b256_lr0.002_5.2K_DF2K_x4
+PSNR log entries: 2
+Highest logged PSNR: 27.9397 dB | iteration: not recorded
+Latest PSNR entry: 27.9397 dB
+Source: experiments/SAFMN_ModelC10_AffineEverySample_b256_lr0.002_5.2K_DF2K_x4/train_SAFMN_ModelC10_AffineEverySample_b256_lr0.002_5.2K_DF2K_x4_20261025_113236.log:390
+Last 5 PSNR records:
+  experiments/SAFMN_ModelC10_AffineEverySample_b256_lr0.002_5.2K_DF2K_x4/train_SAFMN_ModelC10_AffineEverySample_b256_lr0.002_5.2K_DF2K_x4_20261025_113236.log:383 | PSNR=27.9097 | Best=None | iter=
+  experiments/SAFMN_ModelC10_AffineEverySample_b256_lr0.002_5.2K_DF2K_x4/train_SAFMN_ModelC10_AffineEverySample_b256_lr0.002_5.2K_DF2K_x4_20261025_113236.log:390 | PSNR=27.9397 | Best=None | iter=
+Checkpoints:
+  experiments/SAFMN_ModelC10_AffineEverySample_b256_lr0.002_5.2K_DF2K_x4/models/net_g_5000.pth (1.9 MB)
+  experiments/SAFMN_ModelC10_AffineEverySample_b256_lr0.002_5.2K_DF2K_x4/models/net_g_latest.pth (1.9 MB)
+
+====================================================================================================
+EXPERIMENT: SAFMN_ModelC10_AffineEverySample_b256_lr0.002_5.2K_DF2K_x4_Rerun
+PSNR log entries: 2
+Highest logged PSNR: 27.8243 dB | iteration: not recorded
+Latest PSNR entry: 27.8243 dB
+Source: experiments/SAFMN_ModelC10_AffineEverySample_b256_lr0.002_5.2K_DF2K_x4_Rerun/train_SAFMN_ModelC10_AffineEverySample_b256_lr0.002_5.2K_DF2K_x4_Rerun_20261106_175217.log:385
+Last 5 PSNR records:
+  experiments/SAFMN_ModelC10_AffineEverySample_b256_lr0.002_5.2K_DF2K_x4_Rerun/train_SAFMN_ModelC10_AffineEverySample_b256_lr0.002_5.2K_DF2K_x4_Rerun_20261106_175217.log:385 | PSNR=27.8243 | Best=None | iter=
+  experiments/SAFMN_ModelC10_AffineEverySample_b256_lr0.002_5.2K_DF2K_x4_Rerun/train_SAFMN_ModelC10_AffineEverySample_b256_lr0.002_5.2K_DF2K_x4_Rerun_20261106_175217.log:390 | PSNR=27.8243 | Best=None | iter=
+Checkpoints:
+  experiments/SAFMN_ModelC10_AffineEverySample_b256_lr0.002_5.2K_DF2K_x4_Rerun/models/net_g_5200.pth (1.9 MB)
+  experiments/SAFMN_ModelC10_AffineEverySample_b256_lr0.002_5.2K_DF2K_x4_Rerun/models/net_g_latest.pth (1.9 MB)
+
+====================================================================================================
+EXPERIMENT: SAFMN_ModelC10_Affine_b256_lr0.002_5.2K_DF2K_x4
+PSNR log entries: 2
+Highest logged PSNR: 28.3656 dB | iteration: not recorded
+Latest PSNR entry: 28.3656 dB
+Source: experiments/SAFMN_ModelC10_Affine_b256_lr0.002_5.2K_DF2K_x4/train_SAFMN_ModelC10_Affine_b256_lr0.002_5.2K_DF2K_x4_20261024_171854.log:390
+Last 5 PSNR records:
+  experiments/SAFMN_ModelC10_Affine_b256_lr0.002_5.2K_DF2K_x4/train_SAFMN_ModelC10_Affine_b256_lr0.002_5.2K_DF2K_x4_20261024_171854.log:383 | PSNR=28.3278 | Best=None | iter=
+  experiments/SAFMN_ModelC10_Affine_b256_lr0.002_5.2K_DF2K_x4/train_SAFMN_ModelC10_Affine_b256_lr0.002_5.2K_DF2K_x4_20261024_171854.log:390 | PSNR=28.3656 | Best=None | iter=
+Checkpoints:
+  experiments/SAFMN_ModelC10_Affine_b256_lr0.002_5.2K_DF2K_x4/models/net_g_5000.pth (1.9 MB)
+  experiments/SAFMN_ModelC10_Affine_b256_lr0.002_5.2K_DF2K_x4/models/net_g_latest.pth (1.9 MB)
+
+====================================================================================================
+EXPERIMENT: SAFMN_ModelC10_StrongAffine_b256_lr0.002_5.2K_DF2K_x4
+PSNR log entries: 2
+Highest logged PSNR: 28.3486 dB | iteration: not recorded
+Latest PSNR entry: 28.3486 dB
+Source: experiments/SAFMN_ModelC10_StrongAffine_b256_lr0.002_5.2K_DF2K_x4/train_SAFMN_ModelC10_StrongAffine_b256_lr0.002_5.2K_DF2K_x4_20261024_215055.log:390
+Last 5 PSNR records:
+  experiments/SAFMN_ModelC10_StrongAffine_b256_lr0.002_5.2K_DF2K_x4/train_SAFMN_ModelC10_StrongAffine_b256_lr0.002_5.2K_DF2K_x4_20261024_215055.log:383 | PSNR=28.3090 | Best=None | iter=
+  experiments/SAFMN_ModelC10_StrongAffine_b256_lr0.002_5.2K_DF2K_x4/train_SAFMN_ModelC10_StrongAffine_b256_lr0.002_5.2K_DF2K_x4_20261024_215055.log:390 | PSNR=28.3486 | Best=None | iter=
+Checkpoints:
+  experiments/SAFMN_ModelC10_StrongAffine_b256_lr0.002_5.2K_DF2K_x4/models/net_g_5000.pth (1.9 MB)
+  experiments/SAFMN_ModelC10_StrongAffine_b256_lr0.002_5.2K_DF2K_x4/models/net_g_latest.pth (1.9 MB)
+
+====================================================================================================
+EXPERIMENT: SAFMN_ModelC10_StrongerAffineRot90_b256_lr0.002_5.2K_DF2K_x4
+PSNR log entries: 2
+Highest logged PSNR: 27.8540 dB | iteration: not recorded
+Latest PSNR entry: 27.8540 dB
+Source: experiments/SAFMN_ModelC10_StrongerAffineRot90_b256_lr0.002_5.2K_DF2K_x4/train_SAFMN_ModelC10_StrongerAffineRot90_b256_lr0.002_5.2K_DF2K_x4_20261025_210248.log:390
+Last 5 PSNR records:
+  experiments/SAFMN_ModelC10_StrongerAffineRot90_b256_lr0.002_5.2K_DF2K_x4/train_SAFMN_ModelC10_StrongerAffineRot90_b256_lr0.002_5.2K_DF2K_x4_20261025_210248.log:383 | PSNR=27.8245 | Best=None | iter=
+  experiments/SAFMN_ModelC10_StrongerAffineRot90_b256_lr0.002_5.2K_DF2K_x4/train_SAFMN_ModelC10_StrongerAffineRot90_b256_lr0.002_5.2K_DF2K_x4_20261025_210248.log:390 | PSNR=27.8540 | Best=None | iter=
+Checkpoints:
+  experiments/SAFMN_ModelC10_StrongerAffineRot90_b256_lr0.002_5.2K_DF2K_x4/models/net_g_5000.pth (1.9 MB)
+  experiments/SAFMN_ModelC10_StrongerAffineRot90_b256_lr0.002_5.2K_DF2K_x4/models/net_g_latest.pth (1.9 MB)
+
+====================================================================================================
+EXPERIMENT: SAFMN_ModelC10_b256_lr0.002_5.2K_DF2K_x4
+PSNR log entries: 2
+Highest logged PSNR: 28.1706 dB | iteration: not recorded
+Latest PSNR entry: 28.1706 dB
+Source: experiments/SAFMN_ModelC10_b256_lr0.002_5.2K_DF2K_x4/train_SAFMN_ModelC10_b256_lr0.002_5.2K_DF2K_x4_20260929_123323.log:390
+Last 5 PSNR records:
+  experiments/SAFMN_ModelC10_b256_lr0.002_5.2K_DF2K_x4/train_SAFMN_ModelC10_b256_lr0.002_5.2K_DF2K_x4_20260929_123323.log:383 | PSNR=28.1254 | Best=None | iter=
+  experiments/SAFMN_ModelC10_b256_lr0.002_5.2K_DF2K_x4/train_SAFMN_ModelC10_b256_lr0.002_5.2K_DF2K_x4_20260929_123323.log:390 | PSNR=28.1706 | Best=None | iter=
+Checkpoints:
+  experiments/SAFMN_ModelC10_b256_lr0.002_5.2K_DF2K_x4/models/net_g_5000.pth (1.9 MB)
+  experiments/SAFMN_ModelC10_b256_lr0.002_5.2K_DF2K_x4/models/net_g_latest.pth (1.9 MB)
+
+====================================================================================================
+EXPERIMENT: SAFMN_ModelC25_AffineEverySample_b256_lr0.002_13K_DF2K_x4
+PSNR log entries: 3
+Highest logged PSNR: 28.1483 dB | iteration: not recorded
+Latest PSNR entry: 28.1483 dB
+Source: experiments/SAFMN_ModelC25_AffineEverySample_b256_lr0.002_13K_DF2K_x4/train_SAFMN_ModelC25_AffineEverySample_b256_lr0.002_13K_DF2K_x4_20261025_113236.log:472
+Last 5 PSNR records:
+  experiments/SAFMN_ModelC25_AffineEverySample_b256_lr0.002_13K_DF2K_x4/train_SAFMN_ModelC25_AffineEverySample_b256_lr0.002_13K_DF2K_x4_20261025_113236.log:383 | PSNR=27.9194 | Best=None | iter=
+  experiments/SAFMN_ModelC25_AffineEverySample_b256_lr0.002_13K_DF2K_x4/train_SAFMN_ModelC25_AffineEverySample_b256_lr0.002_13K_DF2K_x4_20261025_113236.log:437 | PSNR=28.1370 | Best=None | iter=
+  experiments/SAFMN_ModelC25_AffineEverySample_b256_lr0.002_13K_DF2K_x4/train_SAFMN_ModelC25_AffineEverySample_b256_lr0.002_13K_DF2K_x4_20261025_113236.log:472 | PSNR=28.1483 | Best=None | iter=
+Checkpoints:
+  experiments/SAFMN_ModelC25_AffineEverySample_b256_lr0.002_13K_DF2K_x4/models/net_g_10000.pth (1.9 MB)
+  experiments/SAFMN_ModelC25_AffineEverySample_b256_lr0.002_13K_DF2K_x4/models/net_g_5000.pth (1.9 MB)
+  experiments/SAFMN_ModelC25_AffineEverySample_b256_lr0.002_13K_DF2K_x4/models/net_g_latest.pth (1.9 MB)
+
+====================================================================================================
+EXPERIMENT: SAFMN_ModelC25_Affine_b256_lr0.002_13K_DF2K_x4
+PSNR log entries: 3
+Highest logged PSNR: 28.6512 dB | iteration: not recorded
+Latest PSNR entry: 28.6512 dB
+Source: experiments/SAFMN_ModelC25_Affine_b256_lr0.002_13K_DF2K_x4/train_SAFMN_ModelC25_Affine_b256_lr0.002_13K_DF2K_x4_20261024_171854.log:472
+Last 5 PSNR records:
+  experiments/SAFMN_ModelC25_Affine_b256_lr0.002_13K_DF2K_x4/train_SAFMN_ModelC25_Affine_b256_lr0.002_13K_DF2K_x4_20261024_171854.log:383 | PSNR=28.3039 | Best=None | iter=
+  experiments/SAFMN_ModelC25_Affine_b256_lr0.002_13K_DF2K_x4/train_SAFMN_ModelC25_Affine_b256_lr0.002_13K_DF2K_x4_20261024_171854.log:437 | PSNR=28.6414 | Best=None | iter=
+  experiments/SAFMN_ModelC25_Affine_b256_lr0.002_13K_DF2K_x4/train_SAFMN_ModelC25_Affine_b256_lr0.002_13K_DF2K_x4_20261024_171854.log:472 | PSNR=28.6512 | Best=None | iter=
+Checkpoints:
+  experiments/SAFMN_ModelC25_Affine_b256_lr0.002_13K_DF2K_x4/models/net_g_10000.pth (1.9 MB)
+  experiments/SAFMN_ModelC25_Affine_b256_lr0.002_13K_DF2K_x4/models/net_g_5000.pth (1.9 MB)
+  experiments/SAFMN_ModelC25_Affine_b256_lr0.002_13K_DF2K_x4/models/net_g_latest.pth (1.9 MB)
+
+====================================================================================================
+EXPERIMENT: SAFMN_ModelC25_StrongAffine_b256_lr0.002_13K_DF2K_x4
+PSNR log entries: 3
+Highest logged PSNR: 28.6446 dB | iteration: not recorded
+Latest PSNR entry: 28.6446 dB
+Source: experiments/SAFMN_ModelC25_StrongAffine_b256_lr0.002_13K_DF2K_x4/train_SAFMN_ModelC25_StrongAffine_b256_lr0.002_13K_DF2K_x4_20261024_215054.log:472
+Last 5 PSNR records:
+  experiments/SAFMN_ModelC25_StrongAffine_b256_lr0.002_13K_DF2K_x4/train_SAFMN_ModelC25_StrongAffine_b256_lr0.002_13K_DF2K_x4_20261024_215054.log:383 | PSNR=28.3053 | Best=None | iter=
+  experiments/SAFMN_ModelC25_StrongAffine_b256_lr0.002_13K_DF2K_x4/train_SAFMN_ModelC25_StrongAffine_b256_lr0.002_13K_DF2K_x4_20261024_215054.log:437 | PSNR=28.6359 | Best=None | iter=
+  experiments/SAFMN_ModelC25_StrongAffine_b256_lr0.002_13K_DF2K_x4/train_SAFMN_ModelC25_StrongAffine_b256_lr0.002_13K_DF2K_x4_20261024_215054.log:472 | PSNR=28.6446 | Best=None | iter=
+Checkpoints:
+  experiments/SAFMN_ModelC25_StrongAffine_b256_lr0.002_13K_DF2K_x4/models/net_g_10000.pth (1.9 MB)
+  experiments/SAFMN_ModelC25_StrongAffine_b256_lr0.002_13K_DF2K_x4/models/net_g_5000.pth (1.9 MB)
+  experiments/SAFMN_ModelC25_StrongAffine_b256_lr0.002_13K_DF2K_x4/models/net_g_latest.pth (1.9 MB)
+
+====================================================================================================
+EXPERIMENT: SAFMN_ModelC25_StrongerAffineRot90_b256_lr0.002_13K_DF2K_x4
+PSNR log entries: 3
+Highest logged PSNR: 28.0377 dB | iteration: not recorded
+Latest PSNR entry: 28.0172 dB
+Source: experiments/SAFMN_ModelC25_StrongerAffineRot90_b256_lr0.002_13K_DF2K_x4/train_SAFMN_ModelC25_StrongerAffineRot90_b256_lr0.002_13K_DF2K_x4_20261025_210248.log:437
+Last 5 PSNR records:
+  experiments/SAFMN_ModelC25_StrongerAffineRot90_b256_lr0.002_13K_DF2K_x4/train_SAFMN_ModelC25_StrongerAffineRot90_b256_lr0.002_13K_DF2K_x4_20261025_210248.log:383 | PSNR=27.7582 | Best=None | iter=
+  experiments/SAFMN_ModelC25_StrongerAffineRot90_b256_lr0.002_13K_DF2K_x4/train_SAFMN_ModelC25_StrongerAffineRot90_b256_lr0.002_13K_DF2K_x4_20261025_210248.log:437 | PSNR=28.0377 | Best=None | iter=
+  experiments/SAFMN_ModelC25_StrongerAffineRot90_b256_lr0.002_13K_DF2K_x4/train_SAFMN_ModelC25_StrongerAffineRot90_b256_lr0.002_13K_DF2K_x4_20261025_210248.log:472 | PSNR=28.0172 | Best=None | iter=
+Checkpoints:
+  experiments/SAFMN_ModelC25_StrongerAffineRot90_b256_lr0.002_13K_DF2K_x4/models/net_g_10000.pth (1.9 MB)
+  experiments/SAFMN_ModelC25_StrongerAffineRot90_b256_lr0.002_13K_DF2K_x4/models/net_g_5000.pth (1.9 MB)
+  experiments/SAFMN_ModelC25_StrongerAffineRot90_b256_lr0.002_13K_DF2K_x4/models/net_g_latest.pth (1.9 MB)
+
+====================================================================================================
+EXPERIMENT: SAFMN_ModelC25_b256_lr0.002_13K_DF2K_x4
+PSNR log entries: 3
+Highest logged PSNR: 28.5178 dB | iteration: not recorded
+Latest PSNR entry: 28.5178 dB
+Source: experiments/SAFMN_ModelC25_b256_lr0.002_13K_DF2K_x4/train_SAFMN_ModelC25_b256_lr0.002_13K_DF2K_x4_20260929_011508.log:472
+Last 5 PSNR records:
+  experiments/SAFMN_ModelC25_b256_lr0.002_13K_DF2K_x4/train_SAFMN_ModelC25_b256_lr0.002_13K_DF2K_x4_20260929_011508.log:383 | PSNR=28.2108 | Best=None | iter=
+  experiments/SAFMN_ModelC25_b256_lr0.002_13K_DF2K_x4/train_SAFMN_ModelC25_b256_lr0.002_13K_DF2K_x4_20260929_011508.log:437 | PSNR=28.5057 | Best=None | iter=
+  experiments/SAFMN_ModelC25_b256_lr0.002_13K_DF2K_x4/train_SAFMN_ModelC25_b256_lr0.002_13K_DF2K_x4_20260929_011508.log:472 | PSNR=28.5178 | Best=None | iter=
+Checkpoints:
+  experiments/SAFMN_ModelC25_b256_lr0.002_13K_DF2K_x4/models/net_g_10000.pth (1.9 MB)
+  experiments/SAFMN_ModelC25_b256_lr0.002_13K_DF2K_x4/models/net_g_5000.pth (1.9 MB)
+  experiments/SAFMN_ModelC25_b256_lr0.002_13K_DF2K_x4/models/net_g_latest.pth (1.9 MB)
+
+====================================================================================================
+EXPERIMENT: SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4
+PSNR log entries: 5
+Highest logged PSNR: 27.5274 dB | iteration: not recorded
+Latest PSNR entry: 27.5274 dB
+Source: experiments/SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4/train_SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4_20261026_001419.log:391
+Last 5 PSNR records:
+  experiments/SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4/train_SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4_20261026_001419.log:343 | PSNR=15.8305 | Best=None | iter=
+  experiments/SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4/train_SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4_20261026_001419.log:357 | PSNR=22.2445 | Best=None | iter=
+  experiments/SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4/train_SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4_20261026_001419.log:371 | PSNR=26.0748 | Best=None | iter=
+  experiments/SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4/train_SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4_20261026_001419.log:385 | PSNR=27.4319 | Best=None | iter=
+  experiments/SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4/train_SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4_20261026_001419.log:391 | PSNR=27.5274 | Best=None | iter=
+Checkpoints:
+  experiments/SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4/models/net_g_1000.pth (1.9 MB)
+  experiments/SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4/models/net_g_2000.pth (1.9 MB)
+  experiments/SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4/models/net_g_3000.pth (1.9 MB)
+  experiments/SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4/models/net_g_4000.pth (1.9 MB)
+  experiments/SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4/models/net_g_latest.pth (1.9 MB)
+
+====================================================================================================
+EXPERIMENT: SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4_Rerun
+PSNR log entries: 5
+Highest logged PSNR: 27.5342 dB | iteration: not recorded
+Latest PSNR entry: 27.5342 dB
+Source: experiments/SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4_Rerun/train_SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4_Rerun_20261106_182819.log:391
+Last 5 PSNR records:
+  experiments/SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4_Rerun/train_SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4_Rerun_20261106_182819.log:343 | PSNR=15.7503 | Best=None | iter=
+  experiments/SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4_Rerun/train_SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4_Rerun_20261106_182819.log:357 | PSNR=22.2756 | Best=None | iter=
+  experiments/SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4_Rerun/train_SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4_Rerun_20261106_182819.log:371 | PSNR=26.1130 | Best=None | iter=
+  experiments/SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4_Rerun/train_SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4_Rerun_20261106_182819.log:385 | PSNR=27.4438 | Best=None | iter=
+  experiments/SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4_Rerun/train_SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4_Rerun_20261106_182819.log:391 | PSNR=27.5342 | Best=None | iter=
+Checkpoints:
+  experiments/SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4_Rerun/models/net_g_1000.pth (1.9 MB)
+  experiments/SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4_Rerun/models/net_g_2000.pth (1.9 MB)
+  experiments/SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4_Rerun/models/net_g_3000.pth (1.9 MB)
+  experiments/SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4_Rerun/models/net_g_4000.pth (1.9 MB)
+  experiments/SAFMN_ModelC8_StrongerAffineRot90_b256_lr0.002_4.16K_DF2K_x4_Rerun/models/net_g_latest.pth (1.9 MB)
+
+====================================================================================================
+EXPERIMENT: SAFMN_ModelD10_FiLM_b256_lr0.002_5.2K_DF2K_x4
+PSNR log entries: 2
+Highest logged PSNR: 27.8474 dB | iteration: not recorded
+Latest PSNR entry: 27.8474 dB
+Source: experiments/SAFMN_ModelD10_FiLM_b256_lr0.002_5.2K_DF2K_x4/train_SAFMN_ModelD10_FiLM_b256_lr0.002_5.2K_DF2K_x4_20261106_191501.log:441
+Last 5 PSNR records:
+  experiments/SAFMN_ModelD10_FiLM_b256_lr0.002_5.2K_DF2K_x4/train_SAFMN_ModelD10_FiLM_b256_lr0.002_5.2K_DF2K_x4_20261106_191501.log:441 | PSNR=27.8474 | Best=None | iter=
+  experiments/SAFMN_ModelD10_FiLM_b256_lr0.002_5.2K_DF2K_x4/train_SAFMN_ModelD10_FiLM_b256_lr0.002_5.2K_DF2K_x4_20261106_191501.log:446 | PSNR=27.8474 | Best=None | iter=
+Checkpoints:
+  experiments/SAFMN_ModelD10_FiLM_b256_lr0.002_5.2K_DF2K_x4/models/net_g_5200.pth (2.2 MB)
+  experiments/SAFMN_ModelD10_FiLM_b256_lr0.002_5.2K_DF2K_x4/models/net_g_latest.pth (2.2 MB)
+
+====================================================================================================
+EXPERIMENT: SAFMN_ModelD8_FiLM_b256_lr0.002_4.16K_DF2K_x4
+PSNR log entries: 2
+Highest logged PSNR: 27.5368 dB | iteration: not recorded
+Latest PSNR entry: 27.5368 dB
+Source: experiments/SAFMN_ModelD8_FiLM_b256_lr0.002_4.16K_DF2K_x4/train_SAFMN_ModelD8_FiLM_b256_lr0.002_4.16K_DF2K_x4_20261106_192940.log:430
+Last 5 PSNR records:
+  experiments/SAFMN_ModelD8_FiLM_b256_lr0.002_4.16K_DF2K_x4/train_SAFMN_ModelD8_FiLM_b256_lr0.002_4.16K_DF2K_x4_20261106_192940.log:430 | PSNR=27.5368 | Best=None | iter=
+  experiments/SAFMN_ModelD8_FiLM_b256_lr0.002_4.16K_DF2K_x4/train_SAFMN_ModelD8_FiLM_b256_lr0.002_4.16K_DF2K_x4_20261106_192940.log:435 | PSNR=27.5368 | Best=None | iter=
+Checkpoints:
+  experiments/SAFMN_ModelD8_FiLM_b256_lr0.002_4.16K_DF2K_x4/models/net_g_4160.pth (2.2 MB)
+  experiments/SAFMN_ModelD8_FiLM_b256_lr0.002_4.16K_DF2K_x4/models/net_g_latest.pth (2.2 MB)
+
+====================================================================================================
+EXPERIMENT: SAFMN_b64c36n8_500K_DF2K_x4_L1_0.05FFT_archived_20260831_212341
+PSNR log entries: 33
+Highest logged PSNR: 27.5859 dB | iteration: not recorded
+Latest PSNR entry: 27.5859 dB
+Source: experiments/SAFMN_b64c36n8_500K_DF2K_x4_L1_0.05FFT_archived_20260831_212341/train_SAFMN_b64c36n8_500K_DF2K_x4_L1_0.05FFT_20260831_005312.log:532
+Last 5 PSNR records:
+  experiments/SAFMN_b64c36n8_500K_DF2K_x4_L1_0.05FFT_archived_20260831_212341/train_SAFMN_b64c36n8_500K_DF2K_x4_L1_0.05FFT_20260831_005312.log:507 | PSNR=27.5717 | Best=None | iter=
+  experiments/SAFMN_b64c36n8_500K_DF2K_x4_L1_0.05FFT_archived_20260831_212341/train_SAFMN_b64c36n8_500K_DF2K_x4_L1_0.05FFT_20260831_005312.log:513 | PSNR=27.5777 | Best=None | iter=
+  experiments/SAFMN_b64c36n8_500K_DF2K_x4_L1_0.05FFT_archived_20260831_212341/train_SAFMN_b64c36n8_500K_DF2K_x4_L1_0.05FFT_20260831_005312.log:519 | PSNR=27.5814 | Best=None | iter=
+  experiments/SAFMN_b64c36n8_500K_DF2K_x4_L1_0.05FFT_archived_20260831_212341/train_SAFMN_b64c36n8_500K_DF2K_x4_L1_0.05FFT_20260831_005312.log:525 | PSNR=27.5851 | Best=None | iter=
+  experiments/SAFMN_b64c36n8_500K_DF2K_x4_L1_0.05FFT_archived_20260831_212341/train_SAFMN_b64c36n8_500K_DF2K_x4_L1_0.05FFT_20260831_005312.log:532 | PSNR=27.5859 | Best=None | iter=
+Checkpoints:
+  experiments/SAFMN_b64c36n8_500K_DF2K_x4_L1_0.05FFT_archived_20260831_212341/models/net_g_5000.pth (1.9 MB)
+  experiments/SAFMN_b64c36n8_500K_DF2K_x4_L1_0.05FFT_archived_20260831_212341/models/net_g_latest.pth (1.9 MB)
+
+====================================================================================================
+EXPERIMENT: training_log
+PSNR log entries: 606
+Highest logged PSNR: 35.1135 dB | iteration: not recorded
+Latest PSNR entry: 34.6173 dB
+Source: experiments/training_log/train_SAFMN_b48c128n16_500K_DF2K_x2_L1_FFT_20230209_092243.log:5400
+Last 5 PSNR records:
+  experiments/training_log/train_SAFMN_b64c36n8_500K_DF2K_x2_L1_0.05FFT_20221015_202040.log:5238 | PSNR=34.6171 | Best=None | iter=
+  experiments/training_log/train_SAFMN_b64c36n8_500K_DF2K_x2_L1_0.05FFT_20221015_202040.log:5292 | PSNR=34.6166 | Best=None | iter=
+  experiments/training_log/train_SAFMN_b64c36n8_500K_DF2K_x2_L1_0.05FFT_20221015_202040.log:5346 | PSNR=34.6167 | Best=None | iter=
+  experiments/training_log/train_SAFMN_b64c36n8_500K_DF2K_x2_L1_0.05FFT_20221015_202040.log:5400 | PSNR=34.6173 | Best=None | iter=
+  experiments/training_log/train_SAFMN_b64c36n8_500K_DF2K_x2_L1_0.05FFT_20221015_202040.log:5405 | PSNR=34.6173 | Best=None | iter=
+Checkpoints:
